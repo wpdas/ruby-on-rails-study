@@ -1,0 +1,17 @@
+<h1>Products</h1>
+
+<div id="products">
+  <% @products.each do |product| %>
+  <div>
+    <!-- <a href="/products/<%= product.id %>">
+      <%= product.name %>
+    </a> -->
+
+    <!-- does the same as the lines above creating a link -->
+    <%= link_to product.name, product_path(product.id) %>
+    
+    <!-- <%= debug product %> -->
+  </div>
+  <% end %>
+</div>
+
