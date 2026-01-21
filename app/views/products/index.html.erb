@@ -1,6 +1,8 @@
 <h1>Products</h1>
 
-<div id="products">
+<%= link_to "New Product", new_product_path %>
+
+<div id="products" style="margin-top: 20px;">
   <% @products.each do |product| %>
   <div>
     <!-- <a href="/products/<%= product.id %>">

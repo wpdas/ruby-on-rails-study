@@ -22,3 +22,7 @@ Things you may want to cover:
 * Deployment instructions
 
 * ...
+
+# Continue from:
+
+https://guides.rubyonrails.org/getting_started.html#deleting-products
